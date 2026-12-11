@@ -10,7 +10,7 @@
 ## 1. What I Made
 
 *In 2–3 sentences: What is your project? What does it do, and how do you experience it?*
-My project is a video explaining my process of creating a laser-cut diorama standee. You can watch the video or see the pictures of the finished standee.
+My project is a video explaining my process of creating a laser-cut diorama standee of the album cover Morning Grace by Ritsuko Okazaki. You can watch the video or see the pictures of the finished standee.
 ---
 
 ## 2. Skill Integration
